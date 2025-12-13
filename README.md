@@ -1,4 +1,4 @@
-#Deepfake Detection System
+Deepfake Detection System
 =========================
 
 Graduation Project – Simple Overview
